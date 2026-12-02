@@ -15,6 +15,12 @@ const GAMES = [
   { title: "Worms", rom: "rom/worms-europe.gen" },
   { title: "Pirates of Dark Water, The", rom: "rom/pirates-of-dark-water-the-usa.gen" },
   { title: "Aladdin", rom: "rom/aladdin-usa.gen" },
+  { title: "Contra: Hard Corps", rom: "rom/contra-hard-corps-usa-korea-en.gen" },
+  { title: "Gunstar Heroes", rom: "rom/gunstar-heroes-usa.md" },
+  { title: "Phantasy Star IV", rom: "rom/phantasy-star-iv-europe.md" },
+  { title: "Landstalker", rom: "rom/landstalker-usa.md" },
+  { title: "Revenge of Shinobi, The", rom: "rom/revenge-of-shinobi-the-usa-europe.md" },
+  { title: "Street Fighter II': Special Champion Edition", rom: "rom/street-fighter-ii-special-champion-edition-usa.gen" },
 ];
 
 const params = new URLSearchParams(location.search);
