@@ -1,7 +1,7 @@
 # Pazadarozhniki Sega game
 
 Standalone Sega Mega Drive emulator page, moved out of the
-[pazadarozhniki map site](https://github.com/vttrtp/pazadarozhniki).
+[pazadarozgniki map site](https://github.com/vttrtp/pazadarozgniki).
 
 Built on [EmulatorJS](https://emulatorjs.org/) (`stable` channel).
 
