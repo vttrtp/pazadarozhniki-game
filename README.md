@@ -22,7 +22,8 @@ from the EmulatorJS CDN, so the internet is required.
 ```
 
 The script uploads `index.html`, `game.js`, `game.css` and `rom/*` to
-`gs://pazadarozhniki-game` and prints the public URL:
+`gs://pazadarozhniki-game` (project `flats-minsk-qzywa`) and prints the public
+URL:
 
 <https://storage.googleapis.com/pazadarozhniki-game/index.html>
 
